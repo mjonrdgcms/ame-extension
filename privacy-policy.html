@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — A.M.E. Text Analysis</title>
+<style>
+  :root{--ink:#15161a;--mute:#5f6167;--rule:#e2e2dd;--wash:#f6f6f2}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--wash);color:var(--ink);
+       font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:720px;margin:0 auto;padding:48px 24px 80px;background:#fff;
+       border-left:1px solid var(--rule);border-right:1px solid var(--rule);min-height:100vh}
+  h1{font-size:28px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+  .sub{color:var(--mute);font-size:14px;margin:0 0 34px}
+  h2{font-size:16px;margin:34px 0 10px;padding-top:20px;border-top:1px solid var(--rule)}
+  p,li{color:#26272c}
+  ul{padding-left:20px}
+  li{margin-bottom:6px}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+  th{font-weight:600;white-space:nowrap}
+  code{font:14px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--wash);padding:1px 5px}
+  .lede{font-size:17px;background:var(--wash);padding:14px 16px;border-left:4px solid #438088}
+  footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--rule);
+         color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+
+<h1>Privacy Policy</h1>
+<p class="sub">A.M.E. Text Analysis — Chrome extension &nbsp;·&nbsp; Last updated 20 July 2026</p>
+
+<p class="lede">This extension does not collect, transmit, store or sell any of your data.
+Everything it does happens inside your browser.</p>
+
+<h2>What the extension does with page content</h2>
+<p>When you click the extension's toolbar icon, it reads the visible text of the page you are
+viewing — or the text you have selected, if you have made a selection. That text is scored
+against a word list bundled inside the extension, and the result is displayed in the side
+panel.</p>
+<p>The captured text is held in <code>chrome.storage.session</code>, which is browser memory
+that is cleared when Chrome closes. It is never written to disk, never transmitted, and never
+shared with anyone.</p>
+
+<h2>What the extension does not do</h2>
+<ul>
+  <li><strong>No servers.</strong> The extension declares no host permissions and makes no
+      network requests of any kind. There is no <code>fetch</code>,
+      <code>XMLHttpRequest</code>, <code>WebSocket</code> or <code>sendBeacon</code> anywhere
+      in its code.</li>
+  <li><strong>No tracking.</strong> No analytics, telemetry, crash reporting or usage
+      statistics.</li>
+  <li><strong>No accounts.</strong> No sign-in, no user identifiers, no cookies.</li>
+  <li><strong>No sharing or sale.</strong> No data is transferred to any third party, for any
+      purpose, ever.</li>
+  <li><strong>No page modification.</strong> The extension reads text; it does not alter the
+      pages you visit.</li>
+</ul>
+
+<h2>Permissions, and why each is needed</h2>
+<table>
+  <tr><th><code>activeTab</code></th>
+      <td>Read the text of the page you are on, only at the moment you click the toolbar
+          icon.</td></tr>
+  <tr><th><code>scripting</code></th>
+      <td>Run the text-extraction script on that page at that moment.</td></tr>
+  <tr><th><code>sidePanel</code></th>
+      <td>Display the results panel.</td></tr>
+  <tr><th><code>storage</code></th>
+      <td>Hold the captured text in session memory so the panel can read it. Cleared when the
+          browser closes.</td></tr>
+</table>
+<p>There are no host permissions, standing or optional. The extension has no access to any site
+except the one page you are viewing at the instant you click the icon.</p>
+
+<h2>Data handling summary</h2>
+<table>
+  <tr><th>Personally identifiable information</th><td>Not collected</td></tr>
+  <tr><th>Health information</th><td>Not collected</td></tr>
+  <tr><th>Financial information</th><td>Not collected</td></tr>
+  <tr><th>Authentication information</th><td>Not collected</td></tr>
+  <tr><th>Personal communications</th><td>Not collected or transmitted</td></tr>
+  <tr><th>Location</th><td>Not collected</td></tr>
+  <tr><th>Web history</th><td>Not collected</td></tr>
+  <tr><th>User activity</th><td>Not collected</td></tr>
+  <tr><th>Website content</th><td>Read locally to produce the analysis. Held in session
+      memory only, never transmitted off the device.</td></tr>
+</table>
+
+<h2>Verifying this yourself</h2>
+<p>The extension's code is not obfuscated or minified. Search its files for
+<code>fetch</code>, <code>XMLHttpRequest</code>, <code>WebSocket</code> or
+<code>sendBeacon</code> and you will find none.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the revised version will be published at this address and the date
+above updated.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to
+<strong>[REPLACE THIS WITH YOUR EMAIL ADDRESS]</strong>.</p>
+
+<footer>A.M.E. Text Analysis is a browser extension that profiles writing against seven
+linguistic dichotomies. All scoring runs locally.</footer>
+
+</main>
+</body>
+</html>
